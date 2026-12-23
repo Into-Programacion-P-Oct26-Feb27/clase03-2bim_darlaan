@@ -22,8 +22,11 @@ public class Ejemplo021 {
         // System.out.printf("Uso de la opción length: %d\n", arreglo1.length);
         
         // System.out.printf("Valor en la posición [0][2]\n", arreglo1[0][2]);
-       
+        
         arreglo1[0][2] = 1000;
+        arreglo1 [0][0] = 10;
+        arreglo1 [0][1] = 20;
+        arreglo1 [0][3] = 100;
           
         for (int fila = 0; fila < arreglo1.length; fila++) {
             for (int col = 0; col < arreglo1[fila].length; col++) {

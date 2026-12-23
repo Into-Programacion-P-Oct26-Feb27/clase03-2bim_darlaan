@@ -36,5 +36,7 @@ public class Ejemplo01 {
         // forma 4
         int[][] arreglo4 = {{10, 20}, {100, 200, 300}};
     }
-    
+    /*
+    En un arreglo bidimensional el .lenght me da un numero de filas 
+    */
 }
